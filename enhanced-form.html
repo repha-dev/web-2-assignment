@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Enhanced Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    header, section, article, footer {
+      margin-bottom: 20px;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    legend {
+      font-weight: bold;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #ddd;
+    }
+    input, select, textarea, button {
+      margin: 8px 0;
+      width: 100%;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Welcome to the Enhanced HTML5 Form</h1>
+  <p>This page demonstrates a modern, accessible, and validated form with media, lists, and tables.</p>
+</header>
+
+<section>
+  <h2>📋 Instructions</h2>
+  <ul>
+    <li>Fill out all required fields.</li>
+    <li>Use valid input formats (e.g., email, phone).</li>
+    <li>Submit the form when ready.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>📦 Product Table</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Description</th>
+        <th>Price (USD)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Notebook</td>
+        <td>120 pages, ruled</td>
+        <td>$2.50</td>
+      </tr>
+      <tr>
+        <td>Pen</td>
+        <td>Blue ink, pack of 10</td>
+        <td>$5.00</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>🖼️ Embedded Media</h2>
+  <p>Here’s an inspirational video clip:</p>
+  <video controls width="320">
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</section>
+
+<article>
+  <h2>📝 User Registration Form</h2>
+  <form action="/submit" method="POST">
+    <fieldset>
+      <legend>Personal Details</legend>
+      
+      <label for="fullname">Full Name *</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required autocomplete="name" />
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" placeholder="jane@example.com" required autocomplete="email" />
+
+      <label for="phone">Phone *</label>
+      <input type="tel" id="phone" name="phone" placeholder="0712345678" pattern="07[0-9]{8}" required />
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required />
+    </fieldset>
+
+    <fieldset>
+      <legend>Account Setup</legend>
+
+      <label for="username">Username *</label>
+      <input type="text" id="username" name="username" placeholder="user123" required pattern="^\w{4,12}$" title="4-12 letters/numbers only" />
+
+      <label for="password">Password *</label>
+      <input type="password" id="password" name="password" required minlength="6" placeholder="Enter strong password" />
+
+      <label for="confirm">Confirm Password *</label>
+      <input type="password" id="confirm" name="confirm" required minlength="6" />
+    </fieldset>
+
+    <fieldset>
+      <legend>Preferences</legend>
+
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="ke">Kenya</option>
+        <option value="ug">Uganda</option>
+        <option value="tz">Tanzania</option>
+      </select>
+
+      <label>
+        <input type="checkbox" name="subscribe" checked /> Subscribe to newsletter
+      </label>
+
+      <label for="bio">Short Bio</label>
+      <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself..."></textarea>
+
+      <label for="ref">Referral Code (read-only)</label>
+      <input type="text" id="ref" name="ref" value="TWIVA-KU-2025" readonly />
+    </fieldset>
+
+    <button type="submit">Submit Form</button>
+    <button type="reset">Reset</button>
+  </form>
+</article>
+
+<footer>
+  <p>&copy; 2025 EnhancedForm Inc. | Designed for accessibility and usability</p>
+</footer>
+
+</body>
+</html>
